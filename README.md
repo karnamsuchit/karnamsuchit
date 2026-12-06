@@ -20,9 +20,9 @@ I ship software with AI agent teams, and I engineer the guardrails (specs, revie
 |---|---|---|---|
 | **pocket-planet-pets** | A browser game. I designed its 8-agent team and a pre-commit hook that hashes the staged diff and blocks commits no reviewer agent approved. ~1,150 Vitest cases, 13 Playwright tests. | TypeScript, three.js | In progress |
 | **Lekka** | A Kannada-first app for home food businesses: money in integer paise, per-user query scoping. I directed a 6-agent team. 1,215 pytest tests. | Django, HTMX | In development, not deployed |
-| **research-team** | A Claude Code plugin I specified: one slash command in, one cited report out; an 8-rule checker catches spec drift. | Claude Code plugin | - |
-| **soc-web-platform** | 5 log formats in, ATT&CK-mapped alerts out. | FastAPI, React | - |
-| **the-circle-writers-room** | A multi-agent writing pipeline: JSON continuity state, a fresh-context editor gate, human sign-off on premise and bible (later gates delegated and logged). | Multi-agent pipeline | - |
+| **research-team** | A Claude Code plugin I specified: one slash command in, one cited report out; an 8-rule checker catches spec drift. | Claude Code plugin | In progress |
+| **soc-web-platform** | 5 log formats in, ATT&CK-mapped alerts out. | FastAPI, React | In progress |
+| **the-circle-writers-room** | A multi-agent writing pipeline: JSON continuity state, a fresh-context editor gate, human sign-off on premise and bible (later gates delegated and logged). | Multi-agent pipeline | In progress |
 
 ## AI features I've built
 
