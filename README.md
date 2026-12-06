@@ -1,45 +1,82 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Suchit Karnam, Software Engineer, AI-native. Tested software built with AI agent teams." width="100%">
+  <img src="assets/banner-light.svg" alt="Suchit Karnam, Software Engineer, AI-native. Built with Claude Code agent teams." width="100%">
 </picture>
 
-I ship software with AI agent teams, and I engineer the guardrails (specs, review gates, tests) that keep their output correct.
+I build software with Claude Code agent teams, and I write the specs, review gates and tests that decide what gets merged.
 
-## How I work
+Bengaluru. B.E. Computer Science, 2026. Production support at an HR/payroll technology company.
 
-**spec → agents build test-first → review gate → tests.** I write the specs and gates; agents write the code.
+## The commit gate
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
-  <img src="assets/flow-light.svg" alt="Flow: spec, then agents build test-first, then review gate, then tests. A rejected review loops back to the agents." width="100%">
-</picture>
+In pocket-planet-pets, a pre-commit hook hashes the exact staged diff. A reviewer agent has to write a verdict file named for that hash, and the file must end with `VERDICT: APPROVED`. Change one staged byte and the hash changes, so the old approval no longer matches and the diff needs a new review. The reviewer is an agent, so the gate proves that the committed diff is the one that was reviewed.
 
-## Featured work
+This is what the hook prints when nobody reviewed the diff:
 
-| Project | What it is | Stack | Status |
-|---|---|---|---|
-| **pocket-planet-pets** | A browser game. I designed its 8-agent team and a pre-commit hook that hashes the staged diff and blocks commits no reviewer agent approved. ~1,150 Vitest cases, 13 Playwright tests. | TypeScript, three.js | In progress |
-| **Lekka** | A Kannada-first app for home food businesses: money in integer paise, per-user query scoping. I directed a 6-agent team. 1,215 pytest tests. | Django, HTMX | In development, not deployed |
-| **research-team** | A Claude Code plugin I specified: one slash command in, one cited report out; an 8-rule checker catches spec drift. | Claude Code plugin | In progress |
-| **soc-web-platform** | 5 log formats in, ATT&CK-mapped alerts out. | FastAPI, React | In progress |
-| **the-circle-writers-room** | A multi-agent writing pipeline: JSON continuity state, a fresh-context editor gate, human sign-off on premise and bible (later gates delegated and logged). | Multi-agent pipeline | In progress |
+```
+--- hash:
+19a3ad0847bbef83c024479887d7b2947c08e5b0
+--- commit (no approval):
+pre-commit: no ppp-reviewer approval for this exact staged diff.
+  expected: .git/ppp-review/19a3ad0847bbef83c024479887d7b2947c08e5b0.md ending with the line 'VERDICT: APPROVED'
+  run the ppp-reviewer agent on the staged changes, then commit again.
+exit=1
+```
 
-## AI features I've built
+<details>
+<summary>Approved, then the diff changes</summary>
 
-- **Retrieval prototype** for my co-authored IEEE paper ([INSPIRE 2025](https://ieeexplore.ieee.org/document/11300486/), third author): 1,124-article Karnataka monument corpus, `nomic-embed-text-v1` embeddings in FAISS, top-5 retrieval grounding Llama 3.2. Notebook prototype, no evals. Image identification was a teammate's.
-- **LLM-as-judge:** a fresh-context editor agent scores drafts on an 8-dimension rubric (chapter 1: 3.875 → 4.375).
+With a verdict file for that exact hash, the commit goes through:
 
-## Next up
+```
+[gate-demo 1fd734e] test
+ 1 file changed, 1 insertion(+)
+ create mode 100644 scratch.txt
+exit=0
+```
+
+After a soft reset, an edit to the staged file and a new commit, the hash is different and the commit is refused again:
+
+```
+new hash: 5dff945e14465434c6e2bd5918af306fd38f8c05
+pre-commit: no ppp-reviewer approval for this exact staged diff.
+  expected: .git/ppp-review/5dff945e14465434c6e2bd5918af306fd38f8c05.md ending with the line 'VERDICT: APPROVED'
+  run the ppp-reviewer agent on the staged changes, then commit again.
+exit=1
+```
+
+</details>
+
+## Projects
+
+The three projects below are private while I clean them up for release.
+
+**Lekka**  
+A Kannada-first web app for home food businesses, built for one-handed use on a phone. 1,215 pytest tests. I directed a 6-agent team.  
+Django, HTMX. In development, not deployed.
+
+**pocket-planet-pets**  
+A 3D browser game for phone and desktop. I designed the 8-agent team and the commit gate above. About 1,150 Vitest cases and 13 Playwright tests.  
+TypeScript, three.js. In progress.
+
+**research-team**  
+A Claude Code plugin I specified. An 8-rule checker fails when any agent's configuration drifts from the spec.  
+Claude Code plugin. v0.1.0, in progress.
+
+Also built: soc-web-platform (FastAPI and React, turns 5 log formats into ATT&CK-mapped alerts) and the-circle-writers-room (a multi-agent writing pipeline with a fresh-context editor gate).
+
+## Earlier LLM work
+
+- Retrieval prototype for a co-authored IEEE paper ([INSPIRE 2025](https://ieeexplore.ieee.org/document/11300486/), third author). A 1,124-article Karnataka monument corpus, `nomic-embed-text-v1` embeddings in FAISS, top-5 retrieval grounding Llama 3.2. Notebook prototype, no evals. Image identification was a teammate's.
+
+## Next
 
 <!-- CURRENTLY-BUILDING:START -->
-- **KnowBridge v2** (planned; no spec yet): syllabus PDF in, cited MCQs out, evals in CI.
-- **Monument Lens** (planned, after KnowBridge v2): photo in, cited landmark history out; tool-calling agent + MCP server, rebuilding the IEEE project.
+Planned: KnowBridge v2 (syllabus PDF in, cited MCQs out, evals in CI) and Monument Lens.
 <!-- CURRENTLY-BUILDING:END -->
 
-## Stack
+## Tools
 
-Python · TypeScript · Django · FastAPI · React · three.js · pytest · Vitest · Playwright · Git hooks · Claude Code (subagents, skills, plugins, hooks)
-
-Day job: production support at an HR/payroll technology company.
+**Languages** Python, TypeScript, Bash. **Web** Django, HTMX, FastAPI, React, three.js. **Testing** pytest, Vitest, Playwright, JSON Schema validation, git hooks. **Agent tooling** Claude Code (subagents, skills, plugins, hooks).
 
 [LinkedIn](https://www.linkedin.com/in/suchit-karnam/) · [suchitkarnam@gmail.com](mailto:suchitkarnam@gmail.com)
