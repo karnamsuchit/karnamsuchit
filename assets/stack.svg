@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="30" viewBox="0 0 900 30" role="img" aria-labelledby="t">
+  <title id="t">Stack: Python, TypeScript, Django, FastAPI, React, three.js, pytest, Vitest, Playwright, Git hooks, Claude Code</title>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#f1f5f9" text-anchor="middle">
+    <g transform="translate(0,0)"><rect width="64" height="30" rx="6" fill="#1e293b"/><rect width="4" height="30" rx="2" fill="#38bdf8"/><text x="34" y="20">Python</text></g>
+    <g transform="translate(70,0)"><rect width="92" height="30" rx="6" fill="#1e293b"/><rect width="4" height="30" rx="2" fill="#38bdf8"/><text x="48" y="20">TypeScript</text></g>
+    <g transform="translate(168,0)"><rect width="66" height="30" rx="6" fill="#1e293b"/><rect width="4" height="30" rx="2" fill="#38bdf8"/><text x="35" y="20">Django</text></g>
+    <g transform="translate(240,0)"><rect width="72" height="30" rx="6" fill="#1e293b"/><rect width="4" height="30" rx="2" fill="#38bdf8"/><text x="38" y="20">FastAPI</text></g>
+    <g transform="translate(318,0)"><rect width="58" height="30" rx="6" fill="#1e293b"/><rect width="4" height="30" rx="2" fill="#38bdf8"/><text x="32" y="20">React</text></g>
+    <g transform="translate(382,0)"><rect width="74" height="30" rx="6" fill="#1e293b"/><rect width="4" height="30" rx="2" fill="#38bdf8"/><text x="39" y="20">three.js</text></g>
+    <g transform="translate(462,0)"><rect width="62" height="30" rx="6" fill="#1e293b"/><rect width="4" height="30" rx="2" fill="#38bdf8"/><text x="34" y="20">pytest</text></g>
+    <g transform="translate(530,0)"><rect width="62" height="30" rx="6" fill="#1e293b"/><rect width="4" height="30" rx="2" fill="#38bdf8"/><text x="34" y="20">Vitest</text></g>
+    <g transform="translate(598,0)"><rect width="86" height="30" rx="6" fill="#1e293b"/><rect width="4" height="30" rx="2" fill="#38bdf8"/><text x="45" y="20">Playwright</text></g>
+    <g transform="translate(690,0)"><rect width="84" height="30" rx="6" fill="#1e293b"/><rect width="4" height="30" rx="2" fill="#38bdf8"/><text x="44" y="20">Git hooks</text></g>
+    <g transform="translate(780,0)"><rect width="100" height="30" rx="6" fill="#1e293b"/><rect width="4" height="30" rx="2" fill="#a78bfa"/><text x="52" y="20">Claude Code</text></g>
+  </g>
+</svg>
