@@ -1,126 +1,33 @@
-# Hi, I'm Suchit Karnam 👋
-### Aspiring SOC Analyst | Threat Detection | SIEM | Python | AI/ML | Log Analysis
----
-## 🔐 About Me
-🎓 Final-year Computer Science student focused on cybersecurity, SOC operations, and AI-assisted automation
-🛡️ Building hands-on projects involving threat detection, SIEM, and log analysis
-🤖 Experienced with OCR, information retrieval, and large language models through applied AI projects
-🌐 Interested in network traffic analysis, IOC detection, and security monitoring
-🧠 Exploring practical blue-team workflows and incident investigation concepts
-📄 Co-author of an IEEE conference publication on ML-powered historical site identification
----
-## ⚡ Cybersecurity Focus Areas
-- SOC Operations
-- Threat Detection
-- Log Analysis
-- PCAP Analysis
-- Security Monitoring
-- Network Traffic Investigation
-- MITRE ATT&CK
-- SIEM Fundamentals
----
-## 🤖 AI/ML & Automation Focus Areas
-- OCR & Document Processing
-- Information Retrieval
-- LLM Integration
-- Workflow Automation
-- API Integration
----
-## 🛠️ Tools & Technologies
-### 🔹 Security Tools
-- Wireshark
-- tshark
-- Wazuh
-- Splunk
-- Kali Linux
-### 🔹 Programming & Development
-- Python
-- FastAPI
-- React
-- TailwindCSS
-### 🔹 AI/ML & Data
-- Llama 3.2
-- NumPy
-- Pandas
-- Scikit-learn
-### 🔹 Databases
-- MongoDB
-- Firebase
-### 🔹 Systems & Networking
-- Linux CLI
-- Windows
-- TCP/IP
-- DNS
-- HTTP/HTTPS
----
-# 🚀 Featured Projects
-## 🔹 SOC Threat Detection & Security Monitoring Platform
-🔗 [GitHub Repository](https://github.com/karnamsuchit/soc-web-platform)
+# Software Engineer, AI-native: tested software built with AI agent teams
 
-Python-based SOC monitoring platform for automated log ingestion, threat detection, and security event analysis.
+I ship software with AI agent teams, and I engineer the guardrails (specs, review gates, tests) that keep their output correct.
 
-### Key Features
-- Multi-format log analysis
-- Threat detection workflows
-- IOC identification
-- MITRE ATT&CK mapping
-- Security analytics dashboard
+**How I work:** spec → agents build test-first → review gate → tests. I write the specs and gates; agents write the code.
 
-### Tech Stack
-```yaml
-Python
-FastAPI
-React
-TailwindCSS
-MITRE ATT&CK
-Kali Linux
-```
----
-## 🔹 Monument History Generator
+## Featured work
 
-A system that generates historical narratives using location information extracted from images, combining retrieval and generative AI.
+- **pocket-planet-pets** (in progress): a TypeScript/three.js browser game. I designed its 8-agent team and a pre-commit hook that hashes the staged diff and blocks commits no reviewer agent approved. ~1,150 Vitest cases, 13 Playwright tests.
+- **Lekka** (in development, not deployed): a Kannada-first Django + HTMX app for home food businesses: money in integer paise, per-user query scoping. I directed a 6-agent team. 1,215 pytest tests.
+- **research-team**: a Claude Code plugin I specified: one slash command in, one cited report out; an 8-rule checker catches spec drift.
+- **soc-web-platform**: FastAPI + React: 5 log formats in, ATT&CK-mapped alerts out.
+- **the-circle-writers-room**: a multi-agent writing pipeline: JSON continuity state, a fresh-context editor gate, human sign-off on premise and bible (later gates delegated and logged).
 
-### Key Features
-- Location-based historical context extraction
-- MongoDB + Llama 3.2 integration for contextual generation
-- Query-driven retrieval using Wikipedia as a knowledge source
-- Research contributed to an IEEE conference publication
+## AI features I've built
 
-### Tech Stack
-```yaml
-Python
-MongoDB
-Llama 3.2
-Wikipedia API
-```
----
-## 🔹 KnowBridge
+- **Retrieval prototype** for my co-authored IEEE paper ([INSPIRE 2025](https://ieeexplore.ieee.org/document/11300486/), third author): 1,124-article Karnataka monument corpus, `nomic-embed-text-v1` embeddings in FAISS, top-5 retrieval grounding Llama 3.2. Notebook prototype, no evals. Image identification was a teammate's.
+- **LLM-as-judge:** a fresh-context editor agent scores drafts on an 8-dimension rubric (chapter 1: 3.875 → 4.375).
 
-A workflow that extracts content from academic syllabus documents using OCR and automates quiz generation with AI.
+## Next up
 
-### Key Features
-- OCR-based syllabus content extraction
-- AI-assisted question generation via external APIs
-- Firebase-backed storage and retrieval of educational content
+<!-- CURRENTLY-BUILDING:START -->
+- **KnowBridge v2** (planned; no spec yet): syllabus PDF in, cited MCQs out, evals in CI.
+- **Monument Lens** (planned, after KnowBridge v2): photo in, cited landmark history out; tool-calling agent + MCP server, rebuilding the IEEE project.
+<!-- CURRENTLY-BUILDING:END -->
 
-### Tech Stack
-```yaml
-Python
-OCR
-Firebase
-Groq API
-```
----
-## 📚 Currently Learning
-- SIEM Workflows
-- Threat Detection Engineering
-- Windows Event Monitoring
-- Security Investigation Techniques
-- SOC Operations
----
-## 📫 Connect With Me
-💼 LinkedIn: [Suchit Karnam](https://www.linkedin.com/in/suchit-karnam)
-📧 Email: suchitkarnam@gmail.com
----
-## ⚡ Goal
-Building practical blue-team and SOC skills alongside applied AI/automation projects — combining hands-on cybersecurity work, SIEM workflows, and threat detection engineering with real-world AI-assisted development experience.
+## Stack
+
+Python · TypeScript · Django · FastAPI · React · three.js · pytest · Vitest · Playwright · Git hooks · Claude Code (subagents, skills, plugins, hooks)
+
+Day job: production support at an HR/payroll technology company.
+
+[LinkedIn](https://www.linkedin.com/in/suchit-karnam/) · [suchitkarnam@gmail.com](mailto:suchitkarnam@gmail.com)
