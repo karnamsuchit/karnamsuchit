@@ -49,7 +49,7 @@ exit=1
 
 ## Projects
 
-The three projects below are private while I clean them up for release.
+research-team is public. Lekka and pocket-planet-pets are private while I clean them up for release.
 
 **Lekka**  
 A Kannada-first web app for home food businesses, built for one-handed use on a phone. 1,215 pytest tests. I directed a 6-agent team.  
@@ -59,9 +59,9 @@ Django, HTMX. In development, not deployed.
 A 3D browser game for phone and desktop. I designed the 8-agent team and the commit gate above. About 1,150 Vitest cases and 13 Playwright tests.  
 TypeScript, three.js. In progress.
 
-**research-team**  
+**[research-team](https://github.com/karnamsuchit/research-team)**  
 A Claude Code plugin I specified. An 8-rule checker fails when any agent's configuration drifts from the spec.  
-Claude Code plugin. v0.1.0, in progress.
+Claude Code plugin. v0.1.0, MIT.
 
 Also built: soc-web-platform (FastAPI and React, turns 5 log formats into ATT&CK-mapped alerts) and the-circle-writers-room (a multi-agent writing pipeline with a fresh-context editor gate).
 
