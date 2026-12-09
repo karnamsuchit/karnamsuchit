@@ -7,7 +7,7 @@ I build software with AI agent teams, and I engineer the guardrails (specs, revi
   <img src="assets/agent-light.svg" alt="A small pixel-art robot carries a change to a commit gate. A stamp says REFUSED, exit 1. It goes to get a review, comes back, and the stamp says APPROVED, exit 0." width="520">
 </picture>
 
-This page is a notebook. Each entry has a date and says what state the work is in.
+This page is a notebook. Each entry has a date and says what state the work is in. Public work comes first; private work follows and is not linked.
 
 ## Right now
 
@@ -15,16 +15,16 @@ This page is a notebook. Each entry has a date and says what state the work is i
 2026-12-07: KnowBridge v2 (syllabus PDF in, cited MCQs out). Private, in progress, not deployed. Evals in CI are planned, not built. Next after it: Monument Lens (planned).
 <!-- CURRENTLY-BUILDING:END -->
 
-## Notebook
+## Public: you can open these
 
-### 2026-12-09 · pocket-planet-pets · private, in progress
+### 2026-12-09 · pocket-planet-pets · playable preview is public, source is private
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/planet-dark.svg">
   <img src="assets/planet-light.svg" alt="A small pixel-art pet hops across the top of a tiny planet, blinks, turns around and hops back." width="520">
 </picture>
 
-A 3D browser game for phone and desktop (TypeScript, three.js). It has about 1,200 Vitest cases and 17 Playwright tests. I designed the 8-agent team and the commit gate.
+**[Play the preview](https://karnamsuchit.github.io/pocket-planet-pets-play/)** (built output only, version 0.1.1). A 3D browser game for phone and desktop (TypeScript, three.js). It has about 1,200 Vitest cases and 17 Playwright tests. I designed the 8-agent team and the commit gate.
 
 The gate is a pre-commit hook. It checks that the committed diff is the one that was reviewed. This is what it prints when nobody reviewed the diff:
 
@@ -91,6 +91,26 @@ Cost, from one run on the current version (CLI estimate): `/brief` took about 21
 
 Not done: QA covered phases 1 and 2. Three commands were run live (one on an earlier version). The other six are only checked statically.
 
+### 2026-05-18 · soc-web-platform · public
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/soc-dark.svg">
+  <img src="assets/soc-light.svg" alt="A small pixel-art shield catches falling log lines. One red line lands and an alert lamp flashes." width="520">
+</picture>
+
+[soc-web-platform](https://github.com/karnamsuchit/soc-web-platform) turns 5 log formats into ATT&CK-mapped alerts (FastAPI and React). I built it in May 2026, before my current job.
+
+It has no automated tests. The "live" view replays three bundled sample datasets; it is not a real feed. The detection rule files document the rules, but the engine does not load them yet.
+
+Planned: a rewrite of its README so it reads as a software project, and a fix for the upload size check.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/soc-plan-dark.svg">
+  <img src="assets/soc-plan-light.svg" alt="A small pixel-art robot erases the old lines of a README sheet on a board, writes a new heading and new lines, and a green check appears." width="520">
+</picture>
+
+## Private work in progress (not linked)
+
 ### 2026-12-07 · KnowBridge v2 · private, in progress, not deployed
 
 <picture>
@@ -121,24 +141,6 @@ What the reviews found:
 - A persona review (an agent playing a fictional home-business owner) said the Kannada sounded like a textbook. It also flagged shared-phone safety and small tap targets. Two fix tasks came out of it.
 
 Not done: some screens, a second owner review, a review by a native Kannada speaker, a deploy, and a hosted test workflow.
-
-### 2026-05-18 · soc-web-platform · public
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/soc-dark.svg">
-  <img src="assets/soc-light.svg" alt="A small pixel-art shield catches falling log lines. One red line lands and an alert lamp flashes." width="520">
-</picture>
-
-[soc-web-platform](https://github.com/karnamsuchit/soc-web-platform) turns 5 log formats into ATT&CK-mapped alerts (FastAPI and React). I built it in May 2026, before my current job.
-
-It has no automated tests. The "live" view replays three bundled sample datasets; it is not a real feed. The detection rule files document the rules, but the engine does not load them yet.
-
-Planned: a rewrite of its README so it reads as a software project, and a fix for the upload size check.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/soc-plan-dark.svg">
-  <img src="assets/soc-plan-light.svg" alt="A small pixel-art robot erases the old lines of a README sheet on a board, writes a new heading and new lines, and a green check appears." width="520">
-</picture>
 
 ## Planning
 
